@@ -157,7 +157,7 @@ June Lai works at the intersection of board oversight, AI governance and systems
 |---|---:|
 | Project leadership and creative technology | 17,000 |
 | Artistic research, visual direction and production | 18,000 |
-| Research, scene ontology and video workflow development | 17,000 |
+| Research, scene ontology, LoRA adaptation/testing and video workflow development | 17,000 |
 | Browser experience development, hosting and launch | 16,000 |
 | Software, compute and digital production costs | 6,000 |
 | Documentation and accessibility preparation | 3,000 |
