@@ -1,5 +1,5 @@
 # Lok Wong browser POV demo
-[Open the live demo](https://hongkong-restaurant-chi.vercel.app/)
+[live demo link](http://localhosthk.june.nance.wonglok.art)
 
 ## Desktop controls
 
