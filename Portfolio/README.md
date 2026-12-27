@@ -1,11 +1,15 @@
 # Portfolio
 
-Place each contributor's selected, approved portfolio materials in this folder. Add only work that the contributor has authorized for this private project repository.
+Examples of our previous work: 
 
-Suggested structure:
+## Lok Wong
 
-- `lok-lok-wong/`
-- `nancy-lokos/`
-- `june-lai/`
+https://wonglok.com/
 
 The proposal references Lok Wong's experimental Hong Kong transformation as an existing project. Keep attribution with any screenshots, videos, or descriptions added here.
+
+## Nancy Lokos
+
+[insert here]
+
+## June Lai
