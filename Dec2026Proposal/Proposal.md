@@ -1,7 +1,5 @@
 # LocalHost: Present Worlds, Possible Worlds
 
-**Proposal draft · HK$80,000 · Browser-based artwork with a companion video sequence**
-
 ## Page 1 — The project
 
 ### Project summary
@@ -29,7 +27,7 @@ The project asks:
 
 **Our interpretation is the artwork’s answer:** a future Hong Kong should be imagined through the relationships and everyday practices people carry forward, not only through new infrastructure. By holding familiar scenes steady while changing their conditions, the artwork makes visible what technology preserves, redistributes or erases. It does not offer one correct future; it offers an authored interpretation that visitors can question and compare with their own.
 
-### Proposed form
+### Proposed format and audience experience
 
 The browser experience will organise a small number of carefully developed scenes as a visual atlas. Visitors can explore each scene, switch between temporal versions and encounter short text that identifies the artistic question behind the change.
 
@@ -78,7 +76,7 @@ This distinction helps the work stay clear about what is evidenced and what is i
 
 ### Research-enriched scene development
 
-June Lai and Lok Lok Wong are developing a workflow to turn research into scenes enriched with custom ontology. In this project, the workflow will help fill contextual gaps between the available LocalHost material and the scenes needed to make a coherent present and future world.
+June Lai is developing a workflow to turn research into scenes enriched with custom ontology. In this project, the workflow will help fill contextual gaps between the available LocalHost material and the scenes needed to make a coherent present and future world.
 
 The workflow will:
 
@@ -142,7 +140,7 @@ Lok Lok Wong is a Hong Kong-based creative technologist whose public work includ
 Nancy Lokos is a Hong Kong-based designer and abstract artist with experience in art direction, visual identity, illustration and user experience design. Public profile material describes more than 17 years in art direction before her move into UX. Her work and public speaking also engage with accessible design. She will guide the visual research, image selection and artistic treatment of the scenes. ([LinkedIn profile](https://www.linkedin.com/in/nancy-lokos/); [public interview](https://beingneighbourly.com/articles/art-for-arts-sake/); [design leaders panel](https://friends.figma.com/events/details/figma-hong-kong-presents-a-conversation-with-design-leaders-grow-your-design-career/))
 
 **June Lai — Research, scene ontology and video workflow**  
-June Lai works at the intersection of board oversight, AI governance and systems research. Her research focuses on how complex technical and governance questions can be structured so decision-makers can understand responsibilities, capabilities and controls. For this project, she will bring that research and systems-thinking background to the workflow for developing context-enriched scenes and a custom ontology. She will work with Lok Lok Wong to connect research with scene production, and apply her developing video workflow to the translation of scene relationships into moving images. ([GitHub repository](https://github.com/june-lai-ceo))
+June Lai works at the intersection of board oversight, AI governance and systems research. Her research focuses on how complex technical and governance questions can be structured so decision-makers can understand responsibilities, capabilities and controls. For this project, she will bring that research and systems-thinking background to the workflow for developing context-enriched scenes and a custom ontology. She will connect research with scene production, and apply her developing video workflow to the translation of scene relationships into moving images. ([GitHub repository](https://github.com/june-lai-ceo))
 
 ### Work plan
 
