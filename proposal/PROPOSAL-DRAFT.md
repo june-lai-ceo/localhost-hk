@@ -20,7 +20,7 @@ The browser experience will organise a small number of carefully developed scene
 
 A companion video sequence will use framing, gesture, duration and movement to carry relationships that still images may flatten. June Lai and Lok Lok Wong are developing a workflow that connects research, scene development and video production. This commission will apply that workflow to the LocalHost materials and test how research-enriched context can guide both still and moving images.
 
-The project will prioritise a polished, accessible browser experience over a full AR or VR installation. This keeps production within the HK$80,000 budget while leaving room for substantial artist research, model testing and image and video production.
+The proposed scope and budget cover a polished, accessible browser experience and a companion video sequence. An AR version may be explored during the research phase, building on Lok Lok Wong’s existing experimental work. Whether AR is included in the final production will depend on what the research establishes, the technical and artistic fit, and the remaining budget. This keeps the core artwork achievable within HK$80,000 while allowing the team to assess whether an AR extension would add value.
 
 ## Page 2 — Research and future scenarios
 
@@ -114,6 +114,8 @@ Our work would take a different approach: Hong Kong scenes developed from LocalH
 
 At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
 
+Lok Lok Wong has also built an experimental AR version for Hong Kong transformation: [hongkong-transformation.vercel.app](https://hongkong-transformation.vercel.app/). This existing work offers a point of reference for exploring how a future scene might extend into a viewer’s surroundings. It is a precedent for the team’s discussion, not a promised deliverable. The funded core remains the browser experience and video; AR will be considered after the research phase and included only if it fits the artistic direction and available production resources.
+
 ## Page 4 — Team, delivery and budget
 
 ### Team
@@ -132,7 +134,7 @@ June Lai works at the intersection of board oversight, AI governance and systems
 1. **Research and scoping:** review dataset access, rights, categories and selected scene candidates.
 2. **Workflow and scene development:** define the initial research-to-scene process, including how contextual gaps, assumptions and artistic invention will be recorded.
 3. **Scene schema and consistency:** identify present and future elements, relationships and temporal changes needed for coherent scenes.
-4. **Model and visual tests:** create present-scene studies using a LocalHost LoRA; test whether future transformations are better handled through weight adjustment or production prompting.
+4. **Model and visual tests:** create present-scene studies using a LocalHost LoRA; test whether future transformations are better handled through weight adjustment or production prompting. Review whether the research supports an AR extension, using Lok Lok Wong’s experimental Hong Kong transformation work as a reference point.
 5. **Art and video production:** curate and edit visual material and produce a companion video sequence.
 6. **Browser experience and launch:** build the interactive presentation, refine accessibility and publish the artwork with concise interpretive text.
 
@@ -149,7 +151,7 @@ June Lai works at the intersection of board oversight, AI governance and systems
 | Production contingency | 3,000 |
 | **Total** | **80,000** |
 
-The budget funds research and production time alongside the software and compute required for the work. Actual software, compute and hosting needs will be confirmed during initial testing. The project will keep its scene count and interaction scope proportionate to the commission so that development costs do not displace artist time.
+The budget funds research and production time alongside the software and compute required for the browser experience and video. Actual software, compute and hosting needs will be confirmed during initial testing. AR is not assumed in the budgeted core; if the research phase indicates a strong artistic and technical case, the team will assess whether a limited AR extension can fit the available resources without compromising the browser and video outcomes.
 
 ### Intended outcomes
 
