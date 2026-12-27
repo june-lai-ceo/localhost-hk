@@ -1,13 +1,5 @@
 # LocalHost — Present Worlds, Possible Worlds
 
-## Demo Video
-
-https://github.com/user-attachments/assets/785f63fe-9fc4-404b-a7ca-041a5711ba0d
-
-## Demo Link
-
-https://localhosthk.june.nance.wonglok.art/
-
 ## TL;DR
 
 This project explores the missing context as a creative artistic layer to address the gap formed in LoRA trained models for a culture project.  
@@ -28,16 +20,23 @@ It uses LocalHost materials and, subject to access, at least one LocalHost HK Lo
 
 *Proposal concept art; not a LocalHost LoRA output or final production scene.*
 
+## Demo Video
+
+https://github.com/user-attachments/assets/785f63fe-9fc4-404b-a7ca-041a5711ba0d
+
+## Demo Link
+
+https://localhosthk.june.nance.wonglok.art/
+
+## Demo Details
+
+- [Current demo recording](ProposalDemo/proposal-demo-v003.mp4)
+- [Demo notes and controls](ProposalDemo/DemoLink.md)
+
 ## Proposal
 
 - [Proposal — Markdown source](Dec2026Proposal/Proposal.md)
 - [Proposal — PDF](Dec2026Proposal/Proposal.pdf)
-
-## Demo
-
-- [Open the working browser POV demo](http://localhosthk.june.nance.wonglok.art)
-- [Current demo recording](ProposalDemo/proposal-demo-v003.mp4)
-- [Demo notes and controls](ProposalDemo/DemoLink.md)
 
 ## Team
 
