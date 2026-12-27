@@ -11,7 +11,7 @@ June works where board oversight meets AI systems. Her board-facing focus is hel
 
 An AI governance educator, technology entrepreneur, scientist and finance executive, June brings operating and corporate development experience to that work. Her background across corporate development, strategic change, finance and audit informs how she evaluates the effect of technology and control decisions on capital, customers, operations and licence to operate. Her research links board capability and diversity with the oversight of AI systems that hire, lend, score, moderate or allocate opportunities.
 
-For *Present Worlds, Possible Worlds*, June is developing a research-to-scene workflow with Lok Wong. The workflow uses a custom ontology to enrich scene context, distinguish source-supported detail from inference and artistic invention, and maintain internal consistency between present and speculative worlds. She is also developing a video workflow for carrying scene relationships into moving-image production.
+For *Present Worlds, Possible Worlds*, June is developing a research-to-scene workflow with Lok Wong and Nancy Lokos. The workflow uses a custom ontology to enrich scene context, distinguish source-supported detail from inference and artistic invention, and maintain internal consistency between present and speculative worlds. She is also developing a video workflow for carrying scene relationships into moving-image production.
 
 ## Board oversight and governance profile
 
