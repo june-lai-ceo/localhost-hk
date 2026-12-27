@@ -151,7 +151,7 @@ Lok Wong’s current [browser POV demo](http://localhosthk.june.nance.wonglok.ar
   <a href="../ProposalDemo/proposal-demo-v003.mp4">Open or download Lok Wong’s browser demo recording</a>.
 </video>
 
-*Lok Wong’s browser POV demo recording. [Open or download the MP4](../ProposalDemo/proposal-demo-v003.mp4) if inline playback is unavailable.*
+*Lok Wong’s browser POV demo recording. [Open or download the MP4](https://github.com/june-lai-ceo/localhost-hk/blob/main/ProposalDemo/proposal-demo-v003.mp4) if inline playback is unavailable.*
 
 The supplementary proposal screen recording is also embedded below.
 
