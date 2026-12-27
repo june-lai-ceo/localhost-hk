@@ -31,11 +31,11 @@ The project asks:
 
 ### Proposed format and audience experience
 
-The browser experience will focus on one setting shown as one present-day anchor and two possible futures. Visitors can compare the same framing across versions and encounter short text that identifies what changed and what remains uncertain. The companion video target is 60–90 seconds, with captions and a transcript. Browser controls will be keyboard operable, respect reduced-motion settings, and include a text equivalent and a low-bandwidth still-image fallback.
+The browser experience will focus on one setting shown as one present-day anchor and two possible futures. Visitors can compare the same framing across versions and encounter short text that identifies what changed and what remains uncertain. The commissioned first-person POV scene will support mouse navigation and keyboard movement. Lok Wong’s current desktop demo uses `T` to change eras and `W/A/S/D` to move. The companion video target is 60–90 seconds, with captions and a transcript. Browser controls will be keyboard operable, respect reduced-motion settings, and include a text equivalent and a low-bandwidth still-image fallback.
 
 A companion video sequence will use framing, gesture, duration and movement to carry relationships that still images may flatten. June Lai is developing the research-to-scene workflow and custom ontology; Nancy Lokos will lead artistic direction, interpreting the ontology’s populated and missing elements as visual questions and decisions. Lok Wong will lead creative technology and the browser experience. The team will apply the workflow to LocalHost materials to guide still and moving images.
 
-The proposed scope and budget cover the browser comparison and companion video. AR is outside this commission’s production scope; Lok Wong’s existing experimental AR work is cited as a precedent only. This keeps the core artwork achievable within HK$80,000.
+The proposed scope and budget cover the browser comparison and companion video. Lok Wong’s prior AR tests did not render well enough for this experience, so the proposed audience interaction is a web-based first-person POV that visitors navigate with a mouse. AR is outside this commission’s production scope. This keeps the core artwork achievable within HK$80,000.
 
 The following concept images explore possible directions for food and dining, including communal eating, service and intergenerational use. They are separate visual studies, not illustrations of the market storyboard below, LocalHost LoRA outputs or finished artwork.
 
@@ -140,22 +140,33 @@ Possible historical scenes may be included if the available material and rights 
 
 ### Brief Demo Built for this Proposal
 
-This brief demo uses a multi-view concept sheet to explore a future tea restaurant from different viewpoints. It is an early visual study, not a continuity-approved scene or a LocalHost LoRA output. The current sheet varies booth placement between views; that visible drift is a useful test case for the scene workflow. The next iteration will use a simple floor plan and fixed camera positions to check whether objects and routes remain consistent. Lok is developing a separate `Proposal Demo` folder for additional work; those materials can be integrated once they are ready and approved.
+This brief demo uses a multi-view concept sheet to explore a future tea restaurant from different viewpoints. It is an early visual study, not a continuity-approved scene or a LocalHost LoRA output. The current sheet varies booth placement between views; that visible drift is a useful test case for the scene workflow. The next iteration will use a simple floor plan and fixed camera positions to check whether objects and routes remain consistent.
 
 <p><a href="images/future-tea-restaurant-demo-views.jpeg"><img src="images/future-tea-restaurant-demo-views.jpeg" alt="Brief demo concept sheet showing front, back, left, right, ceiling and floor views of a future tea restaurant" width="190"></a></p>
 
 *Brief demo study — multiple viewpoints of one speculative tea-restaurant scene, for considering spatial continuity across a browser-based experience and video sequence.*
 
+Lok Wong’s current browser POV demo can be [opened live](https://hongkong-restaurant-chi.vercel.app/); its [desktop and mobile controls are documented here](../ProposalDemo/DemoLink.md). Visitors can change era and move through the scene in first person. The accompanying MP4 is a working demonstration, not a LocalHost LoRA output or the final commissioned artwork.
+
 <video controls playsinline preload="metadata" width="100%">
-  <source src="media/brief-demo-recording.mov" type="video/quicktime">
-  <a href="media/brief-demo-recording.mov">Open or download the brief demo recording</a>.
+  <source src="../ProposalDemo/proposal-demo-v002.mp4" type="video/mp4">
+  <a href="../ProposalDemo/proposal-demo-v002.mp4">Open or download Lok Wong’s browser demo recording</a>.
 </video>
 
-*Brief demo recording — screen capture of the proposal demo. [Open or download the video](media/brief-demo-recording.mov) if inline playback is unavailable.*
+*Lok Wong’s browser POV demo recording. [Open or download the MP4](../ProposalDemo/proposal-demo-v002.mp4) if inline playback is unavailable.*
+
+The supplementary proposal screen recording is also embedded below.
+
+<video controls playsinline preload="metadata" width="100%">
+  <source src="media/brief-demo-recording.mov" type="video/quicktime">
+  <a href="media/brief-demo-recording.mov">Open or download the supplementary proposal recording</a>.
+</video>
+
+*Supplementary proposal screen recording. The production preview planned for week 12 is a small context and audience check. A public demo event is optional and would require LocalHost support described below.*
 
 At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
 
-Lok Wong has built experimental AR work for Hong Kong transformation: [Hong Kong Transformation](https://hongkong-transformation.vercel.app/) and [Hong Kong Restaurant](https://hongkong-restaurant-chi.vercel.app/). This existing work is a precedent for the team’s discussion, not a deliverable in this commission. AR development is outside the funded scope; the HK$80,000 core is the browser experience and video.
+Lok Wong has built experimental AR work for Hong Kong transformation: [Hong Kong Transformation](https://hongkong-transformation.vercel.app/) and [Hong Kong Restaurant](https://hongkong-restaurant-chi.vercel.app/). These are cited as prior experiments. Because AR did not render well enough for this audience experience, the proposal uses the browser-based POV demo instead.
 
 ### Example from another repo of a more comprehensive transformation
 
@@ -188,7 +199,13 @@ The estimated schedule is **16 weeks (four project months)** from award, assumin
 | **3. Comparison and continuity design** | Month 1–2, weeks 3–6 | 4 weeks | Define one present anchor and two futures with the same framing, floor plan and visual anchors. Decide which relationships persist, change or remain unresolved. **Milestone:** a fixed-frame three-state storyboard and plan for checking spatial consistency. |
 | **4. LoRA and interaction prototype** | Month 2, weeks 5–8 | 4 weeks | June leads the research and model tests once access is granted; Lok prototypes the browser comparison; Nancy reviews visual direction. Explore prompt-led futures; test synthetic references or weight adaptation only if justified. **Milestone:** a documented LocalHost LoRA contribution and a production route decision. If access is still unresolved, pause the final-scene lock and agree a compliant schedule or scope change with LocalHost. |
 | **5. Artistic and video production** | Month 3–4, weeks 9–14 | 6 weeks | Nancy leads visual direction; June leads video workflow, edit and delivery; the team produces the one-present/two-futures sequence. **Milestone:** rough cut and scene preview by week 12 for context and audience review; approved 60–90 second edit with captions and transcript by week 14. |
-| **6. Browser build, accessibility and launch** | Month 3–4, weeks 9–16 | 8 weeks | Build the comparison experience and interpretive text. **Milestone:** by week 15, check keyboard operation, clear labels for each time state, reduced-motion behaviour, text alternatives, captions/transcript and a low-bandwidth still fallback; publish the final browser artwork and video by week 16. |
+| **6. Browser build, accessibility and launch** | Month 3–4, weeks 9–16 | 8 weeks | Build the comparison experience and interpretive text. **Milestone:** by week 15, check mouse and keyboard operation, clear labels for each time state, reduced-motion behaviour, text alternatives, captions/transcript and a low-bandwidth still fallback; publish the final browser artwork and video by week 16. |
+
+### Technical and logistical support requested from LocalHost
+
+- **Dataset and LoRA access:** release or provide access to at least one LocalHost LoRA, the relevant dataset material and usage/attribution terms early in the project. This is necessary to meet the call’s LoRA requirement and protect the schedule.
+- **Hosting guidance:** confirm any preferred deployment, domain, security or hosting requirements. The project budget covers six months of basic hosting; LocalHost hosting or deployment support would help avoid duplication and is welcome if available.
+- **Optional public demo:** if the project is selected and LocalHost wants a showcase event, the team can demonstrate the web-based first-person POV scene. We would need a venue and a computer with mouse control connected to a large screen or projector on one wall, so the operator can look around and move through the environment while visitors watch. The current demo also uses the keyboard to change eras and move. This event and venue/AV costs are not included in the HK$80,000 production budget.
 
 ### Budget
 

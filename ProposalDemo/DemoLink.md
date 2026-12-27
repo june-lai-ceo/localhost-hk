@@ -1,11 +1,13 @@
-# Demo link
-[demo-link](https://hongkong-restaurant-chi.vercel.app/)
+# Lok Wong browser POV demo
+[Open the live demo](https://hongkong-restaurant-chi.vercel.app/)
 
-## desktop mode
-1. click T to switch different era scenes.
-2. click W,A,S,D to walk around.
+## Desktop controls
 
-## mobile mode
-1. touch the year button to switch between ear scenes.
-2. use joystick to walk around. 
+- Press `T` to switch between eras.
+- Use `W`, `A`, `S` and `D` to move through the scene.
+
+## Mobile controls
+
+- Tap the year button to switch between eras.
+- Use the on-screen joystick to move through the scene.
 

@@ -96,9 +96,12 @@ AR production is outside scope; Lok Wong’s prior AR work is a precedent only.
 
 - **LocalHost project and dataset context:** [localhost-hk.xyz](https://localhost-hk.xyz/)
 - **Open-call post:** [Instagram post](https://www.instagram.com/p/DgpjuOoEpAB/?img_index=1)
-- **Lok Wong’s experimental AR version:** [Hong Kong Transformation](https://hongkong-transformation.vercel.app/). Existing work by Lok Wong, cited as an example rather than a promised deliverable.
+- **Lok Wong’s prior AR tests:** [Hong Kong Transformation](https://hongkong-transformation.vercel.app/). The tests did not render well enough for this project’s audience experience; AR is not proposed.
+- **Lok Wong’s browser POV demo:** [live demo](https://hongkong-restaurant-chi.vercel.app/) and [ProposalDemo files](ProposalDemo/), including desktop/mobile controls and the current MP4.
 - **Browser-based time-shift precedent:** [*Kōenji Station, Tokyo*](https://norio.github.io/tokyo-platform/) by **Norio Shimizu**; see the [public repository](https://github.com/norio/tokyo-platform). This is Shimizu’s work, not work by the LocalHost proposal team.
 - **Private project repository:** [june-lai-ceo/localhost-hk](https://github.com/june-lai-ceo/localhost-hk).
+
+If LocalHost selects the project and wants a public demo event, the team can show the browser-based POV with mouse control and keyboard movement. LocalHost support would be needed for a venue, a computer with mouse and keyboard, and a large screen or wall projector. The event and venue/AV costs are outside the HK$80,000 production budget. AR is not proposed because the prior AR test did not render well enough.
 
 ## CVs and portfolio
 
@@ -110,4 +113,4 @@ AR production is outside scope; Lok Wong’s prior AR work is a precedent only.
 - [June Lai — CV (PDF)](CV/June-Lai-CV.pdf)
 - [`Portfolio/`](Portfolio/) — reserved for selected materials that contributors approve for this private repository.
 
-The supplied PDFs are included alongside Markdown versions for review and editing. June’s project CV draws on her public profile and board-work research. Lok Wong’s write invitation has write access and is pending acceptance. Contributor-approved portfolio samples still need to be added before final submission. The demo MOV is a private-repository working asset; the final PDF submission needs a separately included video attachment or reviewer-accessible media link.
+The supplied PDFs are included alongside Markdown versions for review and editing. June’s project CV draws on her public profile and board-work research. Lok Wong’s write invitation has write access and is pending acceptance. Contributor-approved portfolio samples still need to be added before final submission. Demo recordings live in the private repository; the final PDF submission needs a separately included video attachment or reviewer-accessible media link.
