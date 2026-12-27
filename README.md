@@ -1,5 +1,9 @@
 # LocalHost — Present Worlds, Possible Worlds
 
+![Concept image of a speculative Hong Kong in 2126](futuristic-hk-world.png)
+
+*Proposal concept art; not a LocalHost LoRA output or final production scene.*
+
 ## TL;DR
 
 This project explores the missing context as a creative artistic layer to address the gap formed in LoRA trained models for a culture project.  
@@ -15,10 +19,6 @@ A proposed browser, video and optional music artwork shows an illustrative examp
 ## The Output
 
 It uses LocalHost materials and, subject to access, at least one LocalHost HK LoRA; a custom research-enriched ontology that helps artists develop and compare the scenes creating context for video and music generation across past, present and future states in English, Cantonese and Mandarin.
-
-![Concept image of a speculative Hong Kong in 2126](futuristic-hk-world.png)
-
-*Proposal concept art; not a LocalHost LoRA output or final production scene.*
 
 ## Demo Video
 
