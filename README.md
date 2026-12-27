@@ -26,5 +26,3 @@ Team roles and profile links are listed in the proposal.
 - [Open the working browser POV demo](http://localhosthk.june.nance.wonglok.art)
 - [Watch or download the current demo recording](ProposalDemo/proposal-demo-v003.mp4)
 - [Demo notes and controls](ProposalDemo/DemoLink.md)
-
-The browser demo is a prototype; it is not a LocalHost LoRA output or the final commissioned artwork.
