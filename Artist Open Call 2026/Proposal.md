@@ -14,6 +14,21 @@ The team will use at least one LocalHost LoRA, subject to access and usage condi
 
 The work will not present a single forecast of Hong Kong. It will stage alternative futures as visual propositions. Each scenario will make a change legible while keeping the human activity at its centre.
 
+### Cultural aspect, central idea and questions
+
+The project will explore everyday neighbourhood food culture: the exchanges, routines and small acts of care around buying, preparing and sharing food. A market or street-side food scene can hold more than its visible stalls and objects. It can show how work schedules, trust, informal agreements, weather and shared space shape a daily encounter. The first selected scenes will depend on what the LocalHost dataset actually covers; if its material does not support a market scene, the team will choose a culturally specific scene that is present in the dataset.
+
+The central idea is that a visual dataset can preserve recognisable features of Hong Kong while leaving the relationships that give them meaning unclear. The project will use a custom ontology to research and specify those contextual elements: who is present, what they are doing, what depends on what, and what social or environmental conditions make the scene possible. The ontology helps us ask what context is missing from our current account of a scene. A difference in a generated image alone will not be treated as proof that something was absent from the training data.
+
+The project asks:
+
+- Which aspects of everyday Hong Kong culture are legible in the LocalHost materials, and which require further contextual research?
+- What relationships, routines or forms of care are difficult to represent as isolated objects or visual styles?
+- How can those relations continue, change or come under pressure in different future worlds?
+- When a future scene adds new technology, who gains convenience, who takes on work, and what forms of cultural life persist?
+
+**Our interpretation is the artwork’s answer:** a future Hong Kong should be imagined through the relationships and everyday practices people carry forward, not only through new infrastructure. By holding familiar scenes steady while changing their conditions, the artwork makes visible what technology preserves, redistributes or erases. It does not offer one correct future; it offers an authored interpretation that visitors can question and compare with their own.
+
 ### Proposed form
 
 The browser experience will organise a small number of carefully developed scenes as a visual atlas. Visitors can explore each scene, switch between temporal versions and encounter short text that identifies the artistic question behind the change.
