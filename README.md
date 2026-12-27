@@ -1,6 +1,8 @@
 # LocalHost — Present Worlds, Possible Worlds
 
-**TL;DR:** A proposed browser, video and optional music artwork follows one Hong Kong cha chaan teng across remembered past, present and possible futures. It uses LocalHost materials and, subject to access, a LocalHost LoRA; a custom research-enriched ontology helps artists develop and compare the scenes.
+**TL;DR:** 
+
+A proposed browser, video and optional music artwork shows an illustrative example of our project output that follows one Hong Kong cha chaan teng across remembered past, present and possible futures. It uses LocalHost materials and, subject to access, a LocalHost LoRA; a custom research-enriched ontology helps artists develop and compare the scenes.
 
 ![Concept image of a speculative Hong Kong in 2126](futuristic-hk-world.png)
 
