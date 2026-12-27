@@ -168,8 +168,6 @@ The supplementary proposal screen recording is also embedded below.
 
 At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
 
-Lok Wong’s experimental AR work for Hong Kong transformation is represented by [Hong Kong Transformation](https://hongkong-transformation.vercel.app/). An earlier restaurant deployment is no longer available; the current browser POV preview is linked above and its recording is included with the proposal materials. Because AR did not render well enough for this audience experience, the proposal uses the browser-based POV approach instead.
-
 ### Example from another repo of a more comprehensive transformation
 
 A relevant precedent is [*Kōenji Station, Tokyo* by Norio Shimizu](https://norio.github.io/tokyo-platform/). Shimizu’s public repository describes it as a first-person browser experience in which visitors walk through Kōenji Station in 2026 and 2126. We cite it as **Shimizu’s existing work**, not as part of this project or work by our team. It demonstrates one way a browser-based artwork can let an audience encounter the same place across different times. ([Project repository](https://github.com/norio/tokyo-platform))
@@ -182,7 +180,7 @@ Our work would take a different approach: Hong Kong scenes developed from LocalH
 ### Team
 
 **Lok Wong — Project lead and creative technologist**
-Lok Wong is a Hong Kong-based creative technologist whose public work includes creative coding, WebGL and interactive 3D. His work includes EffectNode and related tools for browser-based visual production. He will lead the project and guide the browser experience, including how visitors move between present and future scenes. ([Profile and work](https://dev.to/wonglok); [EffectNode](https://github.com/wonglok))
+Lok Wong is a Hong Kong-based creative technologist whose public work includes creative coding, WebGL and interactive 3D. His work includes EffectNode and related tools for browser-based visual production. He will lead the project and guide the browser experience, including how visitors move between present and future scenes. ([Profile and work](https://wonglok.com); [Github](https://github.com/wonglok))
 
 **Nancy Lokos — Artist and artistic direction**
 Nancy Lokos is a Hong Kong-based artist, design leader and UX accessibility specialist with experience in art direction, visual identity, illustration and digital product design. She will lead the artistic direction: interpreting the populated and missing ontology nodes, deciding how the data gap becomes a visual proposition, and shaping the image selection, treatment and relationship between present and future scenes. Her accessibility practice will inform how visitors encounter the work. ([LinkedIn profile](https://www.linkedin.com/in/nancy-lokos/); [GitHub](https://github.com/nlokos); [public interview](https://beingneighbourly.com/articles/art-for-arts-sake/); [design leaders panel](https://friends.figma.com/events/details/figma-hong-kong-presents-a-conversation-with-design-leaders-grow-your-design-career/))
