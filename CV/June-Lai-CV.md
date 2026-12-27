@@ -1,28 +1,52 @@
 # June Lai, CFA, CPA
 
-**Research · AI governance · strategy · product development**  
+**Board AI and agent governance · corporate development · technology systems · diversity**
+
 Hong Kong SAR  
 [LinkedIn](https://www.linkedin.com/in/junelaiceo/) · [GitHub](https://github.com/june-lai-ceo)
 
 ## Profile
 
-Scientist, finance executive and governance educator whose work spans scientific research, corporate development, strategy, product innovation and AI governance. June's research practice combines cross-domain source review with structured models that make relationships, assumptions and information gaps explicit. Her current work includes AI governance education for board directors and research into how complex technical and governance issues can be translated into clear questions and decision structures.
+June works where board oversight meets AI systems. Her board-facing focus is helping directors and risk leaders see whether the board can challenge AI and autonomous agents before they act: what a system can do, who owns its deployment, what permissions it holds, who can stop it, and what the controls and logs can actually evidence. She brings together corporate governance, enterprise risk, systems architecture, AI governance and technical research as a board-level synthesizer. Her profile is directed toward independent non-executive and advisory work.
 
-For *Present Worlds, Possible Worlds*, June will work with Lok Lok Wong to develop a research-to-scene workflow. They will use a custom ontology to enrich scene context, distinguish source-supported detail from inference and invention, and maintain consistency between present and speculative worlds. June will apply her developing video workflow to carry scene relationships into moving-image production.
+An AI governance educator, technology entrepreneur, scientist and finance executive, June brings operating and corporate development experience to that work. Her background across corporate development, strategic change, finance and audit informs how she evaluates the effect of technology and control decisions on capital, customers, operations and licence to operate. Her research links board capability and diversity with the oversight of AI systems that hire, lend, score, moderate or allocate opportunities.
 
-## Relevant experience
+For *Present Worlds, Possible Worlds*, June is developing a research-to-scene workflow with Lok Wong. The workflow uses a custom ontology to enrich scene context, distinguish source-supported detail from inference and artistic invention, and maintain internal consistency between present and speculative worlds. She is also developing a video workflow for carrying scene relationships into moving-image production.
+
+## Board oversight and governance profile
+
+- Treats the board skills matrix as a risk map: what the board can challenge, where capability is thin, and which gaps matter to strategy, risk and culture.
+- Separates AI governance into distinct board questions about prevention, detection and evidence, instead of treating “AI” as one undifferentiated skills cell.
+- Examines agent accountability through named owners with authority and time to act, system permissions, escalation and stop paths, and the evidence available after an incident.
+- Brings together technical architecture, enterprise risk, governance duties and legal or regulatory context, while stating residual risks and limits clearly.
+- Connects board skills and diversity to workforce and customer impact, including fairness risks in systems used for hiring, lending, scoring, moderation and allocation.
+- Writes and teaches on board AI oversight, Hong Kong board skills disclosure and accountable governance of agentic AI. Current research includes work toward a response to the Hong Kong Monetary Authority’s Agentic AI discussion paper.
+
+## Selected experience
+
+### AI Board Course — AI governance educator and researcher
+
+- Teaches board directors how to govern AI, with emphasis on oversight, accountability and the questions directors need to be able to challenge.
+- Develops board-facing research and methods on AI and agent governance: accountable owners, permissions, control boundaries, stop authority and what system evidence can establish.
+- Connects technical system design with board duties, enterprise risk and business consequences; distinguishes prevention, detection and evidence, and makes residual risk explicit.
+- Examines board skills and diversity together, including the capability required to oversee AI systems that affect workforce and customer outcomes.
 
 ### Catalyst Lifestyle Limited — Co-founder and Chief Executive Officer
 
-Leads a consumer technology accessories company whose work spans product research and development, strategy, commercial operations and international markets. Catalyst develops products for people using technology in active, outdoor and demanding environments.
+- Leads a consumer technology accessories company working across product research and development, commercial strategy, operations and international markets.
+- Brings operating experience in product decisions, customer needs, organisational development and commercial execution.
 
-### AI Board Course — AI governance educator
+### Corporate development, strategic change and finance
 
-Teaches board directors and senior leaders about AI governance, oversight and accountability. Current research and teaching address how boards can understand technical systems, challenge risk assumptions and connect governance responsibilities with practical system design.
+- Held regional corporate development, regional business development and strategic change roles across insurance, financial services and life sciences, alongside finance and audit experience.
+- Worked on growth, regional development, strategic execution, organisational change and business performance.
+- Applies commercial and financial judgment to technology and governance questions, including how control failures, capability gaps and strategic choices affect capital, customers and organisational resilience.
 
-### Corporate development, strategy and scientific research
+## Selected research and governance work
 
-Earlier work spans research, finance, corporate development and strategic change across biotechnology, pharmaceuticals, insurance and financial services. This experience supports an interdisciplinary approach to evaluating evidence, connecting domains and turning research into usable structures.
+- Board skills disclosure and AI oversight, including the Hong Kong Corporate Governance Code’s board skills matrix provision (CP B.1.5), Part 1 Section J diversity disclosures, and the connection between board capability, workforce diversity and AI-related fairness risks.
+- Agentic AI governance research on authority, permissions, control boundaries, accountable owners, stop paths and the limits of post-event evidence.
+- Research methods that make assumptions, relationships and data gaps visible, including custom ontologies for context-rich visual and technical work.
 
 ## Education and professional credentials
 
@@ -51,4 +75,4 @@ English · French · Cantonese
 
 ---
 
-*This concise project CV is based on June's LinkedIn profile and the project-relevant research and board-work profile. Exact dates are omitted where they are not clearly available in the public profile. The named board-director programme provider is omitted from this public-facing CV.*
+*This project CV draws on June's public profile and internal board-work research. It focuses on relevant expertise and omits exact dates and employer names where the source material available for this draft did not establish them. Research and design work is described as such; it does not imply an appointed board role or completed programme that has not been confirmed.*

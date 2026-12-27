@@ -8,4 +8,4 @@ Suggested structure:
 - `nancy-lokos/`
 - `june-lai/`
 
-The proposal references Lok Lok Wong's experimental Hong Kong transformation as an existing project. Keep attribution with any screenshots, videos, or descriptions added here.
+The proposal references Lok Wong's experimental Hong Kong transformation as an existing project. Keep attribution with any screenshots, videos, or descriptions added here.

@@ -31,15 +31,37 @@ The project asks:
 
 The browser experience will organise a small number of carefully developed scenes as a visual atlas. Visitors can explore each scene, switch between temporal versions and encounter short text that identifies the artistic question behind the change.
 
-A companion video sequence will use framing, gesture, duration and movement to carry relationships that still images may flatten. June Lai is developing the research-to-scene workflow that enriches context with a custom ontology. Lok Lok Wong will lead the creative technology and browser experience, with the team applying the workflow to LocalHost materials to guide both still and moving images.
+A companion video sequence will use framing, gesture, duration and movement to carry relationships that still images may flatten. June Lai is developing the research-to-scene workflow and custom ontology; Nancy Lokos will lead artistic direction, interpreting the ontology’s populated and missing elements as visual questions and decisions. Lok Wong will lead creative technology and the browser experience. The team will apply the workflow to LocalHost materials to guide still and moving images.
 
-The proposed scope and budget cover a polished, accessible browser experience and a companion video sequence. An AR version may be explored during the research phase, building on Lok Lok Wong’s existing experimental work. Whether AR is included in the final production will depend on what the research establishes, the technical and artistic fit, and the remaining budget. This keeps the core artwork achievable within HK$80,000 while allowing the team to assess whether an AR extension would add value.
+The proposed scope and budget cover a polished, accessible browser experience and a companion video sequence. An AR version may be explored during the research phase, building on Lok Wong’s existing experimental work. Whether AR is included in the final production will depend on what the research establishes, the technical and artistic fit, and the remaining budget. This keeps the core artwork achievable within HK$80,000 while allowing the team to assess whether an AR extension would add value.
+
+The following concept images explore how a familiar Hong Kong food setting might be transformed while keeping communal eating, service and intergenerational use in view. They are illustrative direction studies, not LocalHost LoRA outputs or finished artwork.
+
+![Concept study 1: a highly automated future tea restaurant with shared dining, service robots and food delivery systems](images/future-tea-restaurant-concept-01.jpeg)
+
+*Concept study 1 — Future tea restaurant. The image tests how automated service and new spatial systems might coexist with shared dining and familiar food culture.*
+
+![Concept study 2: a neighborhood tea restaurant combining familiar Hong Kong dining with future-facing food systems and robotic assistance](images/future-tea-restaurant-concept-02.jpeg)
+
+*Concept study 2 — Neighborhood tea restaurant. The image considers how everyday and intergenerational dining might persist as food preparation and service change.*
 
 ## Page 2 — Research and future scenarios
 
 ### From research to possible worlds
 
 The project will draw on research about future living, sustainable lifestyles and speculative design. These sources offer ways to ask how technology and social arrangements could shape daily life. They do not provide evidence about what Hong Kong residents will do or what Hong Kong will become.
+
+### The present/future data gap
+
+The project constructs a visual ontology for Hong Kong in two temporal states: present and speculative future. For the present, LocalHost materials and, subject to access and relevance, public geospatial and open image sources can populate scene elements and relationships. The future state begins with no Hong Kong-specific training set or established visual schema. Its nodes are initially empty. The difference between the populated present and unpopulated future is the generative constraint: it makes visible which future details require research, inference or artistic invention.
+
+| Layer | Present Hong Kong | Speculative future Hong Kong |
+|---|---|---|
+| Data availability | LocalHost materials and selected public references, subject to verification | No existing Hong Kong-specific future dataset; references and evidence must be developed through research and artistic decisions |
+| Model starting point | Existing LocalHost LoRAs can be tested as present-world anchors | No ready-made future Hong Kong LoRA or reference set is assumed |
+| Ontology state | Relevant nodes can be populated from available material and contextual research | Nodes begin unpopulated; choices about how to fill, transform or leave them open are part of the artwork |
+
+The ontology is a diagnostic instrument, not the artwork. Its missing nodes identify where current data cannot describe the proposed future. Nancy Lokos will lead the artistic direction that turns those absences into visual propositions: which elements to invent, which relationships to change, and which gaps to leave visible. The artwork is the interpretation of what the schema cannot hold.
 
 The Monash *Scenarios for Future Living* work links emerging technologies to practices of everyday life, while also raising questions about whose expectations and experiences inform technology scenarios. The project will use that tension to ask: **whose routine does a proposed future assume, and whose does it overlook?** ([Monash University](https://www.monash.edu/scenarios-for-future-living/releases/scenarios-for-future-living-emerging-technology-innovation-and-development))
 
@@ -89,7 +111,7 @@ The workflow will:
 - Use those definitions to guide generation, editing, video production and the browser experience.
 - Revise the scene definitions when model tests or production reveal contradictions or missing context.
 
-The ontology is a working structure within the production process. It will help artists make decisions about what to show and how elements connect; it is not a separate public deliverable or a claim that the model contains a complete schema.
+The ontology is a working structure within the production process. It will help artists decide what to show and how elements connect; it is not a separate public deliverable or a claim that a model contains a complete schema. For each selected scene, present-world nodes will be populated from reviewed material, then compared with future-state nodes. The unpopulated or changed nodes will be examined with research and artistic direction. The resulting scene definitions will guide visual generation and production while recording where the team has made an authored leap.
 
 ### A scene schema
 
@@ -109,9 +131,9 @@ The same scene can be considered at more than one level of detail: a street seen
 
 ### Model tests and future production
 
-Early tests will compare selected scene descriptions and outputs made with and without a LocalHost LoRA, where access and conditions permit. The team will keep key elements of each comparison as consistent as practical, then document which visual features recur, which shift and which intended relationships remain difficult to communicate.
+Early tests will compare selected present-scene descriptions and outputs made with and without a LocalHost LoRA, where access and conditions permit. The team will keep key elements of each comparison as consistent as practical, then document which visual features recur, which shift and which intended relationships remain difficult to communicate.
 
-The tests will inform whether it is more suitable to adapt the initial LoRA weights toward a speculative environment or to handle the transformation through prompts and artist direction during production. The choice will depend on the quality of the results, the available time and compute, model access, and the degree of control needed for coherent scenes.
+The future-world training question is also part of the artistic method: a future Hong Kong dataset does not already exist, so a future-specific LoRA cannot be trained on authentic future photographs. If weight adaptation is useful, the team will need to create a small synthetic reference set through model generation, ontology-constrained prompts, selection and artistic editing. The ontology provides the combinatorial constraint; the synthetic images become material for further testing, not evidence about a real future. The team will compare this route with prompt-led production using the present-world LoRA and artist direction. The choice will depend on visual coherence, contextual specificity, time, compute and model access.
 
 The results will inform artistic decisions, not claims about the model’s training data. If a gesture does not appear in our trials, that tells us only what we could not elicit under those conditions. It does not establish that the gesture, object or relationship was absent from the underlying dataset.
 
@@ -119,9 +141,15 @@ Possible historical scenes may be included if the available material and rights 
 
 ### Brief Demo Built for this Proposal 
 
+This brief demo uses a multi-view concept sheet to test how a future tea restaurant might read as a coherent space from different viewpoints. It gives the browser and video exploration a spatial reference for scene continuity; it is an illustrative proposal study, not a finished interactive demo or a LocalHost LoRA output.
+
+![Brief demo concept sheet showing front, back, left, right, ceiling and floor views of a future tea restaurant](images/future-tea-restaurant-demo-views.jpeg)
+
+*Brief demo study — multiple viewpoints of one speculative tea-restaurant scene, for considering spatial continuity across a browser-based experience and video sequence.*
+
 At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
 
-Lok Lok Wong has built an experimental AR version for Hong Kong transformation: [hongkong-transformation](https://hongkong-transformation.vercel.app/) and [hongkong-restaurant] (https://hongkong-restaurant-chi.vercel.app/). This existing work offers a point of reference for exploring how a future scene might extend into a viewer’s surroundings. It is a precedent for the team’s discussion, not a promised deliverable. The funded core remains the browser experience and video; AR will be considered after the research phase and included only if it fits the artistic direction and available production resources.
+Lok Wong has built an experimental AR version for Hong Kong transformation: [hongkong-transformation](https://hongkong-transformation.vercel.app/) and [hongkong-restaurant] (https://hongkong-restaurant-chi.vercel.app/). This existing work offers a point of reference for exploring how a future scene might extend into a viewer’s surroundings. It is a precedent for the team’s discussion, not a promised deliverable. The funded core remains the browser experience and video; AR will be considered after the research phase and included only if it fits the artistic direction and available production resources.
 
 ### Example from another repo of a more comprehensive transformation
 
@@ -134,22 +162,22 @@ Our work would take a different approach: Hong Kong scenes developed from LocalH
 
 ### Team
 
-**Lok Lok Wong — Project lead and creative technologist**  
-Lok Lok Wong is a Hong Kong-based creative technologist whose public work includes creative coding, WebGL and interactive 3D. His work includes EffectNode and related tools for browser-based visual production. He will lead the project and guide the browser experience, including how visitors move between present and future scenes. ([Profile and work](https://dev.to/wonglok); [EffectNode](https://github.com/wonglok))
+**Lok Wong — Project lead and creative technologist**
+Lok Wong is a Hong Kong-based creative technologist whose public work includes creative coding, WebGL and interactive 3D. His work includes EffectNode and related tools for browser-based visual production. He will lead the project and guide the browser experience, including how visitors move between present and future scenes. ([Profile and work](https://dev.to/wonglok); [EffectNode](https://github.com/wonglok))
 
-**Nancy Lokos — Artist and visual direction**  
-Nancy Lokos is a Hong Kong-based designer and abstract artist with experience in art direction, visual identity, illustration and user experience design. Public profile material describes more than 17 years in art direction before her move into UX. Her work and public speaking also engage with accessible design. She will guide the visual research, image selection and artistic treatment of the scenes. ([LinkedIn profile](https://www.linkedin.com/in/nancy-lokos/); [public interview](https://beingneighbourly.com/articles/art-for-arts-sake/); [design leaders panel](https://friends.figma.com/events/details/figma-hong-kong-presents-a-conversation-with-design-leaders-grow-your-design-career/))
+**Nancy Lokos — Artist and artistic direction**
+Nancy Lokos is a Hong Kong-based artist, design leader and UX accessibility specialist with experience in art direction, visual identity, illustration and digital product design. She will lead the artistic direction: interpreting the populated and missing ontology nodes, deciding how the data gap becomes a visual proposition, and shaping the image selection, treatment and relationship between present and future scenes. Her accessibility practice will inform how visitors encounter the work. ([LinkedIn profile](https://www.linkedin.com/in/nancy-lokos/); [GitHub](https://github.com/nlokos); [public interview](https://beingneighbourly.com/articles/art-for-arts-sake/); [design leaders panel](https://friends.figma.com/events/details/figma-hong-kong-presents-a-conversation-with-design-leaders-grow-your-design-career/))
 
-**June Lai — Research, scene ontology and video workflow**  
+**June Lai — Research, scene ontology and video workflow**
 June Lai works at the intersection of board oversight, AI governance and systems research. Her research focuses on how complex technical and governance questions can be structured so decision-makers can understand responsibilities, capabilities and controls. For this project, she will bring that research and systems-thinking background to the workflow for developing context-enriched scenes and a custom ontology. She will connect research with scene production, and apply her developing video workflow to the translation of scene relationships into moving images. ([GitHub repository](https://github.com/june-lai-ceo))
 
 ### Work plan
 
 1. **Research and scoping:** review dataset access, rights, categories and selected scene candidates.
-2. **Workflow and scene development:** define the initial research-to-scene process, including how contextual gaps, assumptions and artistic invention will be recorded.
+2. **Workflow and scene development:** June defines the research-to-scene process and how contextual gaps, assumptions and invention will be recorded; Nancy interprets populated and missing nodes into artistic direction and visual decisions.
 3. **Scene schema and consistency:** identify present and future elements, relationships and temporal changes needed for coherent scenes.
-4. **Model and visual tests:** create present-scene studies using a LocalHost LoRA; test whether future transformations are better handled through weight adjustment or production prompting. Review whether the research supports an AR extension, using Lok Lok Wong’s experimental Hong Kong transformation work as a reference point.
-5. **Art and video production:** curate and edit visual material and produce a companion video sequence.
+4. **Model and visual tests:** create present-scene studies using a LocalHost LoRA; compare prompt-led future production with a small ontology-constrained synthetic reference set for possible weight adaptation. Review whether the research supports an AR extension, using Lok Wong’s experimental Hong Kong transformation work as a reference point.
+5. **Art and video production:** Nancy leads visual direction and scene treatment; June applies the developing video workflow; the team curates and edits material for the companion sequence.
 6. **Browser experience and launch:** build the interactive presentation, refine accessibility and publish the artwork with concise interpretive text.
 
 ### Budget
