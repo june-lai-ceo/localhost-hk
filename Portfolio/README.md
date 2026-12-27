@@ -8,8 +8,9 @@ Examples of our previous work:
 
 # Lok Wong
 
-https://wonglok.com/
-https://www.elife.fun/avatar
+https://wonglok.com
+
+https://www.elife.fun/landing
 
 
 # Nance Lokos — Artist Portfolio
