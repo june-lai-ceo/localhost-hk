@@ -17,6 +17,7 @@
 - [Current demo recording](ProposalDemo/proposal-demo-v003.mp4)
 - [Demo notes and controls](ProposalDemo/DemoLink.md)
 
-## Team CVs
+## Team
 
-- [CV index](CV/README.md)
+- [CVs](CV/README.md)
+- [Portfolios](https://github.com/june-lai-ceo/localhost-hk/tree/main/Portfolio)
