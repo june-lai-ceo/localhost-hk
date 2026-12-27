@@ -87,7 +87,7 @@ The research-to-art process will distinguish four kinds of material:
 3. **Signals of change:** developments or pressures that could alter the conditions of daily life.
 4. **Artistic invention:** the deliberate leap that creates a possible world.
 
-This distinction helps the work stay clear about what is evidenced and what is imagined. A short context review with someone familiar with the chosen setting will check whether the scene’s gestures, food practice and language are plausible, and identify what remains uncertain. Design-fiction methods support combining evidence, assumptions and imaginative leaps; a recent review of speculative-design processes treats the work as a sequence of selecting, exploring, transforming and provoking questions. Those methods will guide the process, while LocalHost access and model trials remain to be confirmed. ([Vistisen, “The Design Fiction Matrix”](https://archive.nordes.org/index.php/n13/article/download/575/543); [Cardenas Cordova, Kelly and Rezayan, “A systematic literature review of the speculative design process”](https://www.cambridge.org/core/journals/design-science/article/systematic-literature-review-of-the-speculative-design-process-and-a-proposed-framework-for-speculative-design/DEEE583F28D2A32AA5965BF85608C17A))
+This distinction helps the scenes have consistency in environment so that they are grounded and recognizable yet distinguishes what could be different in the future as imagined. A short context review with someone familiar with the chosen setting will check whether the scene’s gestures, food practice and language are plausible, and identify what remains uncertain. Design-fiction methods support combining evidence, assumptions and imaginative leaps; a recent review of speculative-design processes treats the work as a sequence of selecting, exploring, transforming and provoking questions. ([Vistisen, “The Design Fiction Matrix”] https://archive.nordes.org/index.php/n13/article/download/575/543); [Cardenas Cordova, Kelly and Rezayan, “A systematic literature review of the speculative design process”](https://www.cambridge.org/core/journals/design-science/article/systematic-literature-review-of-the-speculative-design-process-and-a-proposed-framework-for-speculative-design/DEEE583F28D2A32AA5965BF85608C17A))
 
 ## Enriching and keeping the worlds consistent
 
@@ -97,7 +97,7 @@ June Lai is developing a workflow to turn research into scenes enriched with cus
 
 The workflow will:
 
-- Use the Section 08 theme descriptions to select a bounded scene, then review the released LocalHost materials and LoRA when access and conditions are provided.
+- Use the LoRA theme descriptions when access and conditions are provided.
 - Select a limited set of scenes that can be researched and produced within the commission.
 - Identify visible elements such as places, structures, objects, materials, people, activities and environmental conditions.
 - Research relationships and actions with a brief setting-specific context review: who uses or maintains something, where an activity takes place, what blocks or enables movement, and what changes over time.
@@ -166,7 +166,7 @@ At a preview, the team will ask viewers what changed between versions, who seems
 
 ### Example from another repo of a more comprehensive transformation
 
-A relevant precedent is [*Kōenji Station, Tokyo* by Norio Shimizu](https://norio.github.io/tokyo-platform/). Shimizu’s public repository describes it as a first-person browser experience in which visitors walk through Kōenji Station in 2026 and 2126. We cite it as **Shimizu’s existing work**, not as part of this project or work by our team. It demonstrates one way a browser-based artwork can let an audience encounter the same place across different times. ([Project repository](https://github.com/norio/tokyo-platform))
+A relevant example of related my expansive work is [*Kōenji Station, Tokyo* by Norio Shimizu](https://norio.github.io/tokyo-platform/). Shimizu’s public repository describes it as a first-person browser experience in which visitors walk through Kōenji Station in 2026 and 2126. To attribute this clearly, this is not our work and this is cited as **Shimizu’s existing work**, not as part of this project or work by our team, but we use it as an example of what is possible given more time. It demonstrates one way a browser-based artwork can let an audience encounter the same place across different times. ([Project repository](https://github.com/norio/tokyo-platform))
 
 Our work would take a different approach: Hong Kong scenes developed from LocalHost research, context enrichment through custom ontology, and a browser and video experience that lets visitors compare the present with more than one possible future.
 
@@ -190,7 +190,7 @@ The estimated schedule is **16 weeks from award**, with development planned for 
 
 | Stage | Indicative timeframe | Duration | Work and milestone |
 |---|---|---:|---|
-| **1. Research, scope and access** | January, weeks 1–2 | 2 weeks | Review Section 08 themes, shortlist a setting, and hold an early LocalHost check-in on relevant dataset coverage, LoRA access, use terms and attribution. **Milestone:** bounded scene and documented access route; no pre-award LoRA access assumed. |
+| **1. Research, scope and access** | January, weeks 1–2 | 2 weeks | Review LoRA data, prompts or data extrapolation, shortlist a setting, and hold an early LocalHost check-in on relevant dataset coverage, LoRA access, use terms and attribution. **Milestone:** bounded scene and documented access route; no pre-award LoRA access assumed. |
 | **2. Scene research and context check** | January, weeks 2–4 | 3 weeks | Research the tea-restaurant scene and the “table kept open” story; conduct a short, compensated context review with people familiar with the setting. Check food practice and any Traditional Chinese signage or English text. Mark observed, documented, uncertain and invented details. **Milestone:** approved scene question and context notes, with assumptions labelled. |
 | **3. Temporal comparison and continuity design** | January–February, weeks 3–6 | 4 weeks | Develop a remembered past, present anchor and two futures using the same table, cup, doorway and camera framing. Define what persists, changes or stays unresolved. **Milestone:** four-state storyboard and visual/music continuity brief. |
 | **4. LoRA, music and interaction prototype** | February, weeks 5–8 | 4 weeks | June leads research and model tests after access; Lok prototypes scene/time and music controls; Nancy leads visual and sonic direction. Compare LoRA-influenced and control studies for the present anchor; develop three original time-state music cues and test concise English, Cantonese and Mandarin text/voice options with language review. **Milestone:** documented LoRA contribution, a feasible music plan and production route. |
@@ -208,7 +208,7 @@ The estimated schedule is **16 weeks from award**, with development planned for 
 
 | Item | HK$ |
 |---|---:|
-| Project leadership, coordination and creative technology direction | 17,000 |
+| Lora review, data extrapolation, schema assessment, coordination and creative technology direction | 17,000 |
 | Artistic direction, scene design, original music and visual/video production | 18,000 |
 | Research, compensated scene and language context review, ontology workflow, model tests and video workflow | 17,000 |
 | Browser experience design, implementation and quality checks | 16,000 |
@@ -225,8 +225,6 @@ The commission will produce:
 
 - One researched setting shown through a remembered past, present-day anchor and two speculative futures, with the same framing to support direct comparison in the browser artwork.
 - A 60–90 second companion video with captions and transcript.
-- Three short, original past/present/future music cues for the demo/video, with reviewed English, Cantonese and Mandarin text or voice variants where feasible within the budget.
+- Three short, original past/present/future music cues for the demo/video, with reviewed English, Cantonese and Mandarin text or voice variants where feasible within the budget. Music styles will reflect the different time periods selected for an more immersive multimedia and multi-lingual experience.
 - A keyboard-operable browser comparison with reduced-motion behaviour, text alternatives and a low-bandwidth still fallback.
 - Concise interpretive text and process documentation distinguishing reviewed material, uncertainty, model contribution and artistic invention.
-
-The Tokyo platform is an attributed precedent only; it is not part of the proposed production or work by this team.
