@@ -2,6 +2,11 @@
 
 Examples of our previous work: 
 
+## Artist portfolio pages
+
+- [Nancy Lokos — artist portfolio](Nance-Lokos-Artist-Portfolio.md)
+- [Nancy Lokos — visual portfolio](Nance-Lokos-Visual-Portfolio.md)
+
 # Lok Wong
 
 https://wonglok.com/
