@@ -1,0 +1,163 @@
+# LocalHost: Present Worlds, Possible Worlds
+
+**Proposal draft · HK$80,000 · Browser-based artwork with a companion video sequence**
+
+## Page 1 — The project
+
+### Project summary
+
+*Present Worlds, Possible Worlds* is an artist-led digital artwork that uses the LocalHost dataset to map Hong Kong across present-day scenes and speculative futures. It will combine a browser-based, explorable world with a short video sequence. Visitors will move between paired scenes and see how a place changes when its buildings, technologies, routines or social arrangements change.
+
+The project asks: **What does a dataset make visible about a place, and what relationships does an image leave out?** A generated scene may show a market awning, a street, vegetables and a customer. It may not show who holds an item for someone who is late, who is welcome to pause, or whose work makes the scene possible. We will use these gaps as questions for research and artistic interpretation, not as proof of what the dataset contains.
+
+The team will use at least one LocalHost LoRA, subject to access and usage conditions, to make initial studies of present-day scenes. We will develop a research-based workflow for enriching those scenes with context, defining what belongs in the present and future worlds, and keeping scenes internally consistent. Depending on what initial tests show, the LoRA’s weights may be adapted toward a speculative environment, or the future may be developed through production prompts and artist direction. The project does not assume in advance which approach will work best.
+
+The work will not present a single forecast of Hong Kong. It will stage alternative futures as visual propositions. Each scenario will make a change legible while keeping the human activity at its centre.
+
+### Proposed form
+
+The browser experience will organise a small number of carefully developed scenes as a visual atlas. Visitors can explore each scene, switch between temporal versions and encounter short text that identifies the artistic question behind the change.
+
+A companion video sequence will use framing, gesture, duration and movement to carry relationships that still images may flatten. June Lai and Lok Lok Wong are developing a workflow that connects research, scene development and video production. This commission will apply that workflow to the LocalHost materials and test how research-enriched context can guide both still and moving images.
+
+The project will prioritise a polished, accessible browser experience over a full AR or VR installation. This keeps production within the HK$80,000 budget while leaving room for substantial artist research, model testing and image and video production.
+
+## Page 2 — Research and future scenarios
+
+### From research to possible worlds
+
+The project will draw on research about future living, sustainable lifestyles and speculative design. These sources offer ways to ask how technology and social arrangements could shape daily life. They do not provide evidence about what Hong Kong residents will do or what Hong Kong will become.
+
+The Monash *Scenarios for Future Living* work links emerging technologies to practices of everyday life, while also raising questions about whose expectations and experiences inform technology scenarios. The project will use that tension to ask: **whose routine does a proposed future assume, and whose does it overlook?** ([Monash University](https://www.monash.edu/scenarios-for-future-living/releases/scenarios-for-future-living-emerging-technology-innovation-and-development))
+
+The SPREAD *Scenarios for Sustainable Lifestyles 2050* report offers a way to build different worlds around shared goals while varying how technology is organised and what kinds of human contribution society values. We will adapt this as a prompt for making alternatives, not as a ready-made map of Hong Kong’s future. ([SPREAD report](https://www.cscp.org/wp-content/uploads/2016/05/Scenarios-for-Sustainanle-Lifestyles_2050.pdf))
+
+A published analysis of a synthetic smart-city citizen dataset describes 1,000 fictional profiles with fields such as mobility, time use and household energy, and notes missing income and policy context. These categories may prompt questions about daily routines, but fictional profiles cannot stand in for Hong Kong residents or local evidence. ([Dataset analysis](https://medium.com/@Khairattheanalyst/futuristic-smart-city-citizen-dataset-analysis-b1560a35adb3))
+
+### A scene example: keeping a promise
+
+The following is an **original hypothetical storyboard**, not a documented LocalHost image or a tested model result.
+
+At closing time, a market trader ties a red band around a bunch of choy sum and sets it aside for a regular customer who works late. The video holds on the bundle as a hand reaches toward it.
+
+In one possible future, refrigerated collection compartments keep the vegetables fresh after the trader has gone home. A collection code makes late pickup possible, but the code expires at midnight.
+
+In another, a shared cooling canopy stretches across several stalls. A neighbouring trader stays late and holds the bundle. The customer can ask for more time, but someone must remain at the market.
+
+The camera position stays the same. The red band gives the viewer a point of return. The future difference is carried through gestures, timing and the relationship between trader and customer, as well as through new infrastructure.
+
+This paired scenario helps the team ask what a technological change enables, what it costs and which existing social practices it might preserve or disrupt. It also gives the video workflow a clear production question: what can the audience understand from the image, and what needs to be carried through movement, duration or sequence?
+
+### Design process
+
+The research-to-art process will distinguish four kinds of material:
+
+1. **Observed or documented material:** what the LocalHost dataset and selected local references show.
+2. **Assumptions:** familiar ideas about Hong Kong that may enter our readings of a scene.
+3. **Signals of change:** developments or pressures that could alter the conditions of daily life.
+4. **Artistic invention:** the deliberate leap that creates a possible world.
+
+This distinction helps the work stay clear about what is evidenced and what is imagined. Design-fiction methods support combining evidence, assumptions and imaginative leaps; a recent review of speculative-design processes treats the work as a sequence of selecting, exploring, transforming and provoking questions. Those methods will guide the process, while the project’s Hong Kong scenes and LocalHost model trials remain to be researched and tested. ([Vistisen, “The Design Fiction Matrix”](https://archive.nordes.org/index.php/n13/article/download/575/543); [Cardenas Cordova, Kelly and Rezayan, “A systematic literature review of the speculative design process”](https://www.cambridge.org/core/journals/design-science/article/systematic-literature-review-of-the-speculative-design-process-and-a-proposed-framework-for-speculative-design/DEEE583F28D2A32AA5965BF85608C17A))
+
+## Page 3 — Enriching and keeping the worlds consistent
+
+### Research-enriched scene development
+
+June Lai and Lok Lok Wong are developing a workflow to turn research into scenes enriched with custom ontology. In this project, the workflow will help fill contextual gaps between the available LocalHost material and the scenes needed to make a coherent present and future world.
+
+The workflow will:
+
+- Review the LocalHost dataset descriptions and available LoRAs to understand their stated categories, coverage and conditions of use.
+- Select a limited set of scenes that can be researched and produced within the commission.
+- Identify visible elements such as places, structures, objects, materials, people, activities and environmental conditions.
+- Research relationships and actions: who uses or maintains something, where an activity takes place, what blocks or enables movement, and what changes over time.
+- Separate source-supported detail from assumptions, model output and artistic invention.
+- Define which scene elements carry across time and which change in each future scenario.
+- Use those definitions to guide generation, editing, video production and the browser experience.
+- Revise the scene definitions when model tests or production reveal contradictions or missing context.
+
+The ontology is a working structure within the production process. It will help artists make decisions about what to show and how elements connect; it is not a separate public deliverable or a claim that the model contains a complete schema.
+
+### A scene schema
+
+Each scene will be described through a set of connected dimensions:
+
+| Dimension | What we map |
+|---|---|
+| **Place and scale** | The wider street, a shopfront, an awning edge or another chosen focus |
+| **Geometry and position** | Relative height, distance, orientation, thresholds and routes |
+| **Objects and materials** | Structures, street furniture, surfaces, plants, tools and material qualities |
+| **People and practices** | Activities, roles, gestures, routines and forms of care or exchange |
+| **Relationships** | What is attached to, used by, maintained by or dependent on something else |
+| **Time and state** | Time of day, season, duration, current condition and alternative future states |
+| **Evidence and authorship** | Whether detail comes from a reference, model output, observation or artistic invention |
+
+The same scene can be considered at more than one level of detail: a street seen from across the road, a stall at human scale, and a close view of a hand, surface or object. The team can then decide what needs to remain visually stable across present and future versions, and what should change to make each scenario legible.
+
+### Model tests and future production
+
+Early tests will compare selected scene descriptions and outputs made with and without a LocalHost LoRA, where access and conditions permit. The team will keep key elements of each comparison as consistent as practical, then document which visual features recur, which shift and which intended relationships remain difficult to communicate.
+
+The tests will inform whether it is more suitable to adapt the initial LoRA weights toward a speculative environment or to handle the transformation through prompts and artist direction during production. The choice will depend on the quality of the results, the available time and compute, model access, and the degree of control needed for coherent scenes.
+
+The results will inform artistic decisions, not claims about the model’s training data. If a gesture does not appear in our trials, that tells us only what we could not elicit under those conditions. It does not establish that the gesture, object or relationship was absent from the underlying dataset.
+
+Possible historical scenes may be included if the available material and rights support them. Historical material will not be presented as a complete record, and speculative futures will be clearly distinguished from historical interpretation and present-day references.
+
+### Digital precedent
+
+A relevant precedent is [*Kōenji Station, Tokyo* by Norio Shimizu](https://norio.github.io/tokyo-platform/). Shimizu’s public repository describes it as a first-person browser experience in which visitors walk through Kōenji Station in 2026 and 2126. We cite it as **Shimizu’s existing work**, not as part of this project or work by our team. It demonstrates one way a browser-based artwork can let an audience encounter the same place across different times. ([Project repository](https://github.com/norio/tokyo-platform))
+
+Our work would take a different approach: Hong Kong scenes developed from LocalHost research, context enrichment through custom ontology, and a browser and video experience that lets visitors compare the present with more than one possible future.
+
+### Experience and evaluation
+
+At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
+
+## Page 4 — Team, delivery and budget
+
+### Team
+
+**Lok Lok Wong — Project lead and creative technologist**  
+Lok Lok Wong is a Hong Kong-based creative technologist whose public work includes creative coding, WebGL and interactive 3D. His work includes EffectNode and related tools for browser-based visual production. He will lead the project and guide the browser experience, including how visitors move between present and future scenes. ([Profile and work](https://dev.to/wonglok); [EffectNode](https://github.com/wonglok))
+
+**Nancy Lokos — Artist and visual direction**  
+Nancy Lokos is a Hong Kong-based designer and abstract artist with experience in art direction, visual identity, illustration and user experience design. Public profile material describes more than 17 years in art direction before her move into UX. Her work and public speaking also engage with accessible design. She will guide the visual research, image selection and artistic treatment of the scenes. ([LinkedIn profile](https://www.linkedin.com/in/nancy-lokos/); [public interview](https://beingneighbourly.com/articles/art-for-arts-sake/); [design leaders panel](https://friends.figma.com/events/details/figma-hong-kong-presents-a-conversation-with-design-leaders-grow-your-design-career/))
+
+**June Lai — Research, scene ontology and video workflow**  
+June Lai works at the intersection of board oversight, AI governance and systems research. Her research focuses on how complex technical and governance questions can be structured so decision-makers can understand responsibilities, capabilities and controls. For this project, she will bring that research and systems-thinking background to the workflow for developing context-enriched scenes and a custom ontology. She will work with Lok Lok Wong to connect research with scene production, and apply her developing video workflow to the translation of scene relationships into moving images. ([GitHub repository](https://github.com/june-lai-ceo))
+
+### Work plan
+
+1. **Research and scoping:** review dataset access, rights, categories and selected scene candidates.
+2. **Workflow and scene development:** define the initial research-to-scene process, including how contextual gaps, assumptions and artistic invention will be recorded.
+3. **Scene schema and consistency:** identify present and future elements, relationships and temporal changes needed for coherent scenes.
+4. **Model and visual tests:** create present-scene studies using a LocalHost LoRA; test whether future transformations are better handled through weight adjustment or production prompting.
+5. **Art and video production:** curate and edit visual material and produce a companion video sequence.
+6. **Browser experience and launch:** build the interactive presentation, refine accessibility and publish the artwork with concise interpretive text.
+
+### Budget
+
+| Item | HK$ |
+|---|---:|
+| Project leadership and creative technology | 17,000 |
+| Artistic research, visual direction and production | 18,000 |
+| Research, scene ontology and video workflow development | 17,000 |
+| Browser experience development, hosting and launch | 16,000 |
+| Software, compute and digital production costs | 6,000 |
+| Documentation and accessibility preparation | 3,000 |
+| Production contingency | 3,000 |
+| **Total** | **80,000** |
+
+The budget funds research and production time alongside the software and compute required for the work. Actual software, compute and hosting needs will be confirmed during initial testing. The project will keep its scene count and interaction scope proportionate to the commission so that development costs do not displace artist time.
+
+### Intended outcomes
+
+The commission will produce:
+
+- A browser-based artwork mapping selected present-day Hong Kong scenes and contrasting possible futures.
+- A companion video sequence developed through the project’s research and scene-production workflow.
+- A concise interpretive layer that helps visitors understand what is grounded in source material and what is speculative.
+- A documented account of the artistic process and its questions about how Hong Kong is represented through data and AI.
+
+**Items to confirm before submission:** the call’s exact deliverable and page-count requirements, eligibility, dataset and LoRA access, usage and attribution terms, and hosting expectations. The Tokyo platform is an attributed precedent only; it is not part of the proposed production or work by this team.
