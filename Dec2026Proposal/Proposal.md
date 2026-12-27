@@ -180,12 +180,16 @@ June Lai works at the intersection of board oversight, AI governance and systems
 
 ### Work plan
 
-1. **Research and scoping:** review dataset access, rights, categories and selected scene candidates.
-2. **Workflow and scene development:** June defines the research-to-scene process and how contextual gaps, assumptions and invention will be recorded; Nancy interprets populated and missing nodes into artistic direction and visual decisions.
-3. **Scene schema and consistency:** identify present and future elements, relationships and temporal changes needed for coherent scenes.
-4. **Model and visual tests:** create present-scene studies using a LocalHost LoRA; compare prompt-led future production with a small ontology-constrained synthetic reference set for possible weight adaptation. Review whether the research supports an AR extension, using Lok Wong’s experimental Hong Kong transformation work as a reference point.
-5. **Art and video production:** Nancy leads visual direction and scene treatment; June applies the developing video workflow; the team curates and edits material for the companion sequence.
-6. **Browser experience and launch:** build the interactive presentation, refine accessibility and publish the artwork with concise interpretive text.
+The estimated schedule is **16 weeks (four project months)** from award and access to the LocalHost materials and LoRAs. Calendar dates will be set with the commissioning team once the start date and access arrangements are confirmed. Stages 2–5 overlap where useful; each milestone is an internal production checkpoint, not a separate public deliverable.
+
+| Stage | Indicative timeframe | Duration | Work and milestone |
+|---|---|---:|---|
+| **1. Research and scoping** | Month 1, weeks 1–2 | 2 weeks | Review dataset and LoRA access, rights, categories and scene candidates. **Milestone:** confirm a small scene selection and the references and conditions available for production. |
+| **2. Workflow and scene development** | Month 1, weeks 2–4 | 3 weeks | June defines the research-to-scene process and how contextual gaps, assumptions and invention will be recorded; Nancy interprets populated and missing nodes into artistic direction and visual decisions. **Milestone:** agree the scene questions, research boundaries and working process. |
+| **3. Scene schema and consistency** | Month 1–2, weeks 3–6 | 4 weeks | Identify present and future elements, relationships and temporal changes needed for coherent scenes. **Milestone:** establish which scene relationships persist, change or remain open in each selected future. |
+| **4. Model and visual tests** | Month 2, weeks 5–8 | 4 weeks | Create present-scene studies using a LocalHost LoRA; compare prompt-led future production with a small ontology-constrained synthetic reference set for possible weight adaptation. Review whether the research supports an AR extension, using Lok Wong’s experimental Hong Kong transformation work as a reference point. **Milestone:** choose the production route based on visual tests, access, time and compute. |
+| **5. Art and video production** | Month 3–4, weeks 7–14 | 8 weeks | Nancy leads visual direction and scene treatment; June applies the developing video workflow; the team curates and edits material for the companion sequence. **Milestone:** approve the scene set and complete the edited video sequence for integration. |
+| **6. Browser experience and launch** | Month 3–4, weeks 9–16 | 8 weeks | Lok Wong builds the interactive presentation; the team refines accessibility and interpretive text, tests the scene transitions and prepares publication. **Milestone:** complete the browser artwork, review it with viewers and publish the artwork and video. |
 
 ### Budget
 
