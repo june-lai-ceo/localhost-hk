@@ -1,10 +1,12 @@
 # LocalHost: Present Worlds, Possible Worlds
 
+![Futuristic Hong Kong concept art](futuristic-hk-world.png)
+
 Private working repository for the LocalHost Hong Kong artist open call proposal and collaborative production materials.
 
 ## Proposal
 
-- [`Artist Open Call 2026/Proposal.md`](Artist%20Open%20Call%202026/Proposal.md) — proposal draft and HK$80,000 budget.
+- [`Dec2026Proposal/Proposal.md`](Dec2026Proposal/Proposal.md) — proposal draft and HK$80,000 budget.
 
 ## Team
 
