@@ -101,7 +101,7 @@ The browser experience and video are the budgeted core. Lok Lok Wong’s experim
 ## CVs and portfolio
 
 - [Nancy Lokos — supplied CV (PDF)](CV/Nancy-Lokos-CV.pdf)
-- [Lok Lok Wong — supplied resume (PDF)](CV/Lok-Lok-Wong-CV.pdf)
+- [Lok Wong — supplied resume (PDF)](CV/Lok-Lok-Wong-CV.pdf)
 - [June Lai — concise project CV (Markdown)](CV/June-Lai-CV.md)
 - [`Portfolio/`](Portfolio/) — reserved for selected materials that contributors approve for this private repository.
 
