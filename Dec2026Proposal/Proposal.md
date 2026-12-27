@@ -31,7 +31,7 @@ The project asks:
 
 The browser experience will organise a small number of carefully developed scenes as a visual atlas. Visitors can explore each scene, switch between temporal versions and encounter short text that identifies the artistic question behind the change.
 
-A companion video sequence will use framing, gesture, duration and movement to carry relationships that still images may flatten. June Lai and Lok Lok Wong are developing a workflow that connects research, scene development and video production. This commission will apply that workflow to the LocalHost materials and test how research-enriched context can guide both still and moving images.
+A companion video sequence will use framing, gesture, duration and movement to carry relationships that still images may flatten. June Lai is developing the research-to-scene workflow that enriches context with a custom ontology. Lok Lok Wong will lead the creative technology and browser experience, with the team applying the workflow to LocalHost materials to guide both still and moving images.
 
 The proposed scope and budget cover a polished, accessible browser experience and a companion video sequence. An AR version may be explored during the research phase, building on Lok Lok Wong’s existing experimental work. Whether AR is included in the final production will depend on what the research establishes, the technical and artistic fit, and the remaining budget. This keeps the core artwork achievable within HK$80,000 while allowing the team to assess whether an AR extension would add value.
 

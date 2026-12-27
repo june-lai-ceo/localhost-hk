@@ -39,7 +39,7 @@ The project explores everyday neighbourhood food culture: exchanges, routines an
 
 ## Research and production approach
 
-June Lai and Lok Lok Wong are developing a workflow that uses research to enrich scenes with a custom ontology. The workflow will define places, structures, objects, materials, people, activities, relationships, temporal states and environmental conditions. It will distinguish source-supported detail from assumptions, model output and artistic invention, and help hold the present and speculative worlds internally consistent.
+June Lai is developing a research-to-scene workflow that enriches context with a custom ontology. Lok Lok Wong leads creative technology and the browser experience. The workflow will define places, structures, objects, materials, people, activities, relationships, temporal states and environmental conditions. It will distinguish source-supported detail from assumptions, model output and artistic invention, and help hold the present and speculative worlds internally consistent.
 
 1. Review LocalHost dataset descriptions, LoRA access, coverage, rights and conditions.
 2. Select a small set of culturally grounded scenes that can be researched and produced within the commission.
