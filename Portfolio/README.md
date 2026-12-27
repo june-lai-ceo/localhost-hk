@@ -2,7 +2,7 @@
 
 Examples of our previous work: 
 
-## Artist portfolio pages
+## Nancy Lokos
 
 - [Nancy Lokos — visual portfolio](Nance-Lokos-Visual-Portfolio.md)
 
