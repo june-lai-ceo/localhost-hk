@@ -1,0 +1,12 @@
+@page { size: A4; margin: 0.42in 0.48in 0.44in 0.48in; }
+body { font-family: Arial, sans-serif; font-size: 8pt; line-height: 1.06; color: #171717; }
+h1 { font-size: 16pt; margin: 0 0 5pt; }
+h2 { font-size: 11pt; margin: 8pt 0 3pt; }
+h3 { font-size: 9pt; margin: 6pt 0 2pt; }
+p { margin: 0 0 4pt; }
+ul, ol { margin: 2pt 0 4pt 13pt; padding-left: 4pt; }
+li { margin: 0 0 1.5pt; }
+table { width: 100%; border-collapse: collapse; font-size: 7pt; margin: 3pt 0 5pt; }
+th, td { border: 0.4pt solid #999; padding: 2pt 3pt; vertical-align: top; }
+img { max-width: 44%; max-height: 1.8in; object-fit: contain; margin: 2pt; }
+video { display: none; }

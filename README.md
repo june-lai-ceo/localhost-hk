@@ -9,22 +9,24 @@ Private working repository for a software-based cultural artwork proposal to the
 - **Working title:** *Present Worlds, Possible Worlds*
 - **Requested budget:** HK$80,000, covering artist research and production, model experimentation, software, compute, web development and delivery.
 - **Core form:** an accessible browser-based visual world and companion video sequence.
-- **Optional extension:** AR may be considered after the research phase if it fits the artistic direction and remaining budget.
-- **Proposal draft:** [`Dec2026Proposal/Proposal.md`](Dec2026Proposal/Proposal.md)
+- **AR:** Lok Wong’s existing AR work is cited as a precedent; AR production is outside this HK$80,000 scope.
+- **Proposal source:** [`Dec2026Proposal/Proposal.md`](Dec2026Proposal/Proposal.md)
+- **Five-page A4 PDF render:** [`Dec2026Proposal/Proposal.pdf`](Dec2026Proposal/Proposal.pdf) (generated from the Markdown source; call details still need confirmation)
+- **Print stylesheet:** [`Dec2026Proposal/proposal-print.css`](Dec2026Proposal/proposal-print.css)
 - **CVs:** [`CV/`](CV/)
 - **Portfolio materials:** [`Portfolio/`](Portfolio/)
 
-The project brief supplied for this proposal describes a five-page PDF proposal with CVs and portfolio materials, submitted to [admin@localhost-hk.xyz](mailto:admin@localhost-hk.xyz). It says selected artists must meaningfully incorporate at least one LocalHost LoRA, and describes three commissions: one international and two local Hong Kong. Confirm the current deadline, eligibility, page limit, access, rights and delivery terms before submission. The current proposal is a Markdown draft, not the final PDF.
+The project brief supplied for this proposal describes a five-page PDF proposal with CVs and portfolio materials, submitted to [admin@localhost-hk.xyz](mailto:admin@localhost-hk.xyz). It says selected artists must meaningfully incorporate at least one LocalHost LoRA, and describes three commissions: one international and two local Hong Kong. The LocalHost LoRA has not yet been released to the team, so access and use terms are an explicit first-stage dependency. Confirm the current deadline, eligibility, page limit, access, rights and delivery terms before submission.
 
 ## Proposal (TL;DR)
 
-The project constructs a visual ontology for Hong Kong at two temporal states: present and speculative future. Present-world nodes can be populated from LocalHost materials and selected public references, subject to access and verification. Future-world nodes begin unpopulated because no Hong Kong-specific future dataset or established schema exists. The difference between the two states guides what is researched, inferred and artistically invented. The ontology is a diagnostic instrument; Nancy Lokos leads artistic direction that gives visual form to what the schema cannot hold.
+The project uses Section 08’s themes—food and dining, urban environments, architecture, ecology, geology and everyday cultural life—to research one bounded Hong Kong setting across present and speculative futures. The LocalHost LoRA has not yet been released to the team. Concept images and the current demo are exploratory studies, not LocalHost model outputs. Future nodes start as questions for research and artistic direction; an unassigned node is not proof that relevant data or knowledge does not exist. The ontology is a diagnostic instrument; Nancy Lokos leads artistic direction that gives visual form to what it cannot settle.
 
-The initial LocalHost LoRA can anchor studies of the present. A future-specific LoRA cannot be trained on authentic images of a future that does not exist. If weight adaptation proves useful, the team will create a small synthetic reference set using ontology-constrained prompts, then select and artistically edit it for further tests. The alternative is prompt-led production with artist direction. Comparative tests will guide the choice.
+Once access and use terms are confirmed, a LocalHost LoRA will shape the present-world anchor, and a clearly identified LoRA-influenced element will remain in the finished work. Future scenes will be tested separately through prompt-led production and artist direction; synthetic references or weight adaptation are conditional tests, not assumptions.
 
 ## Cultural focus, central idea and questions
 
-The project explores everyday neighbourhood food culture: exchanges, routines and small acts of care around buying, preparing and sharing food. A market or street-side food scene can show how work schedules, trust, informal agreements, weather and shared space shape an encounter. The first scene will be selected against actual LocalHost coverage; if the dataset does not support a market scene, the team will choose another culturally specific scene present in the material.
+The project explores everyday neighbourhood food culture: exchanges, routines and small acts of care around buying, preparing and sharing food. One setting will be selected after reviewing LocalHost coverage. The same framing will be used for a present-day anchor and two possible futures. A short context review will help identify what is documented, uncertain and invented.
 
 **Central idea:** a dataset can preserve recognisable features of Hong Kong while leaving the relationships that give them meaning unclear. The custom ontology will help identify context needed to describe those relationships and maintain consistency between present and future worlds. A detail that fails to appear in generated output is not, by itself, evidence that the detail was absent from the training data.
 
@@ -39,14 +41,14 @@ The project explores everyday neighbourhood food culture: exchanges, routines an
 
 ## Research and production approach
 
-June Lai is developing a research-to-scene workflow that enriches context with a custom ontology. Lok Wong leads the project’s creative technology and browser experience. Nancy Lokos leads artistic direction, interpreting the ontology’s populated and missing nodes as visual questions and decisions. The workflow describes places, structures, objects, materials, people, activities, relationships, temporal states and environmental conditions. It distinguishes source-supported detail from assumptions, model output and artistic invention, and helps maintain consistency between present and speculative worlds. Missing future nodes are not a defect to conceal: they show where the data ends and artistic intervention begins.
+June Lai is developing a research-to-scene workflow that enriches context with a custom ontology. Lok Wong leads the project’s creative technology and browser experience. Nancy Lokos leads artistic direction, interpreting populated, uncertain and unassigned nodes as visual questions and decisions. The workflow describes places, structures, objects, materials, people, activities, relationships, temporal states and environmental conditions. It distinguishes reviewed material from assumptions, model output and artistic invention, and helps maintain consistency between present and speculative worlds.
 
 1. Review LocalHost dataset descriptions, LoRA access, coverage, rights and conditions.
 2. Select a small set of culturally grounded scenes that can be researched and produced within the commission.
 3. Research the scene context and define elements that persist across time, elements that change, and relationships needed for coherence.
-4. Test present-scene generation with at least one LocalHost LoRA; compare with and without the LoRA where access permits.
-5. Compare prompt-led future production with a small, ontology-constrained synthetic reference set for possible future LoRA adaptation. Treat synthetic imagery as authored material, not evidence about a real future.
-6. Produce and edit the browser scenes and companion video, then review whether viewers can read the social relationships and future changes.
+4. Request and confirm LocalHost LoRA access and use terms; once provided, test it on the present anchor and preserve a documented LoRA-influenced element in the finished work.
+5. Develop two speculative futures through artist-directed prompts; test synthetic reference material or weight adaptation only if permitted and demonstrably useful.
+6. Produce the fixed-frame browser comparison and 60–90 second video; review scene context and accessibility before final launch.
 
 The ontology is part of the working method, not a separate public deliverable. The artwork and video are the interpretation and answer. A synthetic smart-city dataset may prompt questions about routine and mobility, but fictional profiles do not stand in for Hong Kong residents.
 
@@ -62,12 +64,12 @@ These sources inform scenario questions and process. They are not evidence about
 
 ## Proposed outcomes and scope
 
-- A browser-based artwork mapping selected present-day Hong Kong scenes and contrasting possible futures.
-- A companion video sequence developed through the research and scene-production workflow.
-- Concise interpretive text that distinguishes source material from speculation.
-- A documented artistic process and its questions about how Hong Kong is represented through data and AI.
+- One researched setting shown as a present-day anchor and two speculative futures in a browser comparison.
+- A 60–90 second companion video with captions and transcript.
+- Keyboard operation, reduced-motion behaviour, text alternatives and a low-bandwidth still fallback.
+- Concise interpretive text and process documentation distinguishing reviewed material, uncertainty, model contribution and artistic invention.
 
-The browser experience and video are the budgeted core. Lok Wong’s experimental AR work is a reference point for possible extension; AR is not assumed in the core scope.
+AR production is outside scope; Lok Wong’s prior AR work is a precedent only.
 
 ## Team
 
@@ -81,12 +83,12 @@ The browser experience and video are the budgeted core. Lok Wong’s experimenta
 
 | Work | HK$ |
 |---|---:|
-| Project leadership and creative technology | 17,000 |
-| Artistic research, visual direction and production | 18,000 |
-| Research, scene ontology, LoRA adaptation/testing and video workflow development | 17,000 |
-| Browser experience development, hosting and launch | 16,000 |
-| Software, compute and digital production costs | 6,000 |
-| Documentation and accessibility preparation | 3,000 |
+| Project leadership, coordination and creative technology direction | 17,000 |
+| Artistic direction, scene design and visual/video production | 18,000 |
+| Research, compensated scene context review, ontology workflow, model tests and video workflow | 17,000 |
+| Browser experience design, implementation and quality checks | 16,000 |
+| Software, compute, hosting and delivery | 6,000 |
+| Accessibility preparation and process documentation | 3,000 |
 | Production contingency | 3,000 |
 | **Total** | **80,000** |
 
@@ -105,6 +107,7 @@ The browser experience and video are the budgeted core. Lok Wong’s experimenta
 - [Lok Wong — supplied resume (PDF)](CV/Lok-Wong-CV.pdf)
 - [Lok Wong — CV (Markdown)](CV/Lok-Wong-CV.md)
 - [June Lai — project CV (Markdown)](CV/June-Lai-CV.md)
+- [June Lai — CV (PDF)](CV/June-Lai-CV.pdf)
 - [`Portfolio/`](Portfolio/) — reserved for selected materials that contributors approve for this private repository.
 
-The supplied PDFs are included unchanged alongside Markdown versions for review and editing. June’s project CV draws on her public profile and board-work research. Lok Wong’s write invitation has write access and is pending acceptance.
+The supplied PDFs are included alongside Markdown versions for review and editing. June’s project CV draws on her public profile and board-work research. Lok Wong’s write invitation has write access and is pending acceptance. Contributor-approved portfolio samples still need to be added before final submission. The demo MOV is a private-repository working asset; the final PDF submission needs a separately included video attachment or reviewer-accessible media link.
