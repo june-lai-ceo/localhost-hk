@@ -147,6 +147,13 @@ This brief demo uses a multi-view concept sheet to test how a future tea restaur
 
 *Brief demo study — multiple viewpoints of one speculative tea-restaurant scene, for considering spatial continuity across a browser-based experience and video sequence.*
 
+<video controls playsinline preload="metadata" width="100%">
+  <source src="media/brief-demo-recording.mov" type="video/quicktime">
+  <a href="media/brief-demo-recording.mov">Open or download the brief demo recording</a>.
+</video>
+
+*Brief demo recording — screen capture of the proposal demo. [Open or download the video](media/brief-demo-recording.mov) if inline playback is unavailable.*
+
 At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
 
 Lok Wong has built an experimental AR version for Hong Kong transformation: [hongkong-transformation](https://hongkong-transformation.vercel.app/) and [hongkong-restaurant] (https://hongkong-restaurant-chi.vercel.app/). This existing work offers a point of reference for exploring how a future scene might extend into a viewer’s surroundings. It is a precedent for the team’s discussion, not a promised deliverable. The funded core remains the browser experience and video; AR will be considered after the research phase and included only if it fits the artistic direction and available production resources.
