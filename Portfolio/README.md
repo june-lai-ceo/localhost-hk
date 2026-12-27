@@ -130,3 +130,5 @@ Nancy Lokos leads artistic direction for this proposed browser-based artwork and
 * **Location:** Hong Kong (Studio visits available by request)
 
 # June Lai
+
+https://www.catalystcase.com
