@@ -117,17 +117,18 @@ The results will inform artistic decisions, not claims about the model’s train
 
 Possible historical scenes may be included if the available material and rights support them. Historical material will not be presented as a complete record, and speculative futures will be clearly distinguished from historical interpretation and present-day references.
 
-### Digital precedent
+### Brief Demo Built for this Proposal 
+
+At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
+
+Lok Lok Wong has built an experimental AR version for Hong Kong transformation: [hongkong-transformation](https://hongkong-transformation.vercel.app/) and [hongkong-restaurant] (https://hongkong-restaurant-chi.vercel.app/). This existing work offers a point of reference for exploring how a future scene might extend into a viewer’s surroundings. It is a precedent for the team’s discussion, not a promised deliverable. The funded core remains the browser experience and video; AR will be considered after the research phase and included only if it fits the artistic direction and available production resources.
+
+### Example from another repo of a more comprehensive transformation
 
 A relevant precedent is [*Kōenji Station, Tokyo* by Norio Shimizu](https://norio.github.io/tokyo-platform/). Shimizu’s public repository describes it as a first-person browser experience in which visitors walk through Kōenji Station in 2026 and 2126. We cite it as **Shimizu’s existing work**, not as part of this project or work by our team. It demonstrates one way a browser-based artwork can let an audience encounter the same place across different times. ([Project repository](https://github.com/norio/tokyo-platform))
 
 Our work would take a different approach: Hong Kong scenes developed from LocalHost research, context enrichment through custom ontology, and a browser and video experience that lets visitors compare the present with more than one possible future.
 
-### Experience and evaluation
-
-At a preview, the team will ask viewers what changed between versions, who seems able to act in each scene, and what relationships they could or could not read. The artists will use those responses to refine the sequence and its explanations. The goal is not consensus about the best future. It is an artwork that makes its choices legible and gives the audience room to question them.
-
-Lok Lok Wong has also built an experimental AR version for Hong Kong transformation: [hongkong-transformation.vercel.app](https://hongkong-transformation.vercel.app/). This existing work offers a point of reference for exploring how a future scene might extend into a viewer’s surroundings. It is a precedent for the team’s discussion, not a promised deliverable. The funded core remains the browser experience and video; AR will be considered after the research phase and included only if it fits the artistic direction and available production resources.
 
 ## Page 4 — Team, delivery and budget
 
