@@ -4,11 +4,15 @@
 
 Private working repository for the LocalHost Hong Kong artist open call proposal and collaborative production materials.
 
-## Proposal
+## Proposal (TL;DR)
 
-- [`Dec2026Proposal/Proposal.md`](Dec2026Proposal/Proposal.md) — proposal draft and HK$80,000 budget.
+- [`Dec2026Proposal/Proposal.md`](Dec2026Proposal/Proposal.md) - When we explore how AI can describe a future world while managing the key generative constraint for LoRA-based image production. The gap is that we need to develop a schema that reveals what a culture has data for (present) and what it doesn't (future) — this is where artistic intervention lives. We build an visual ontology at two temporal states — present and speculative future.
 
-## Team
+## The problem
+
+You can't train a LoRA on data that doesn't exist yet. The futuristic LoRA requires generating its own training set — which means the base model is prompting its way into a visual it has never seen, using the ontology as the combinatorial engine. The training data is synthetic, the ontology is the constraint, and the gaps in the schema are the creative decisions.
+
+## Team CVs
 
 | Contributor | LinkedIn | GitHub |
 |---|---|---|
@@ -18,8 +22,7 @@ Private working repository for the LocalHost Hong Kong artist open call proposal
 
 ## Portfolio
 
-The [`Portfolio/`](Portfolio/) folder is reserved for selected materials that each contributor has approved for this private project.
+The [`Portfolio/`](Portfolio/) showcases previous work examples.
 
 ## Collaboration
 
-Lok Lok Wong (`wonglok`) has a pending write-access invitation. Nancy Lokos can be invited once her GitHub username is confirmed. The proposal cites Lok Lok Wong's experimental Hong Kong transformation site as an existing example, with attribution; it is not represented as a deliverable by itself.
